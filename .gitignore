@@ -1,0 +1,10 @@
+node_modules
+dist
+# SQLite database + uploaded files (local fs)
+data/
+.env
+.env.*
+!.env.example
+.mates-cache
+.DS_Store
+package-lock.json
